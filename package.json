@@ -1,0 +1,21 @@
+{
+  "name": "cheese-thief-game",
+  "version": "1.0.0",
+  "description": "奶酪大盗 - 在线多人推理游戏",
+  "scripts": {
+    "dev": "python app.py",
+    "start": "python app.py"
+  },
+  "keywords": [
+    "game",
+    "multiplayer",
+    "websocket",
+    "flask"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
+
+
+
